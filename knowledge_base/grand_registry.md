@@ -1,0 +1,9 @@
+# Grand Registry
+
+The Grand Registry is the main headquarters of the organization of the same name. It is located in Upper Harrowgate, Tellune, and was first established in 2559. Many registrars work within the building, and it seems that each one of them handles financial, legal, and other business matters throughout the city.
+
+Registrars at the Grand Registry use a numerical ranking system, where lower numbers outrank higher ones. It is unclear whether more than one registrar is allowed to have the same number, or if promotions are only through vacancies or displacements. For example, going up a rank forces the former owner of the number to go down a rank. Number 1.0 is the highest rank seen, though the decimal place implies that there may be ranks above his or that the higher ranks (9 or higher) go in decimals rather then whole numbers. There is also a special grade for one-hour registrars, such as Sorvessa Nyra, who covered for Desmin Arkwell in 3410, the Li'l Registrar grade.
+
+The Grand Registry Building is located in enormous, and appears to be a cement-grey, windowless perfect cube. Only two entrances are shown: the public entrance and a private entrance the Comet Freight crew entered by lying to a registrar. The building is labyrinthine, to the point where most registrars require a Slowmobile to move about the facility efficiently and trying to find even a washroom can cause some people to go completely insane, including Professor Pellingrave.
+
+Employees communicate by pneumatic tubes, possibly ramifications of the Tube Transport System, which run not only throughout the complex, but have terminals at their assigned businesses, such as the Comet Freight headquarters. At the center of the building is the master in-pile, a room known as the Central Filing, where most incoming messages are deposited for later sorting. The bureaucracy is so inefficient that the pile has been backed up for ages, leaving a mountainous pile of messages.
