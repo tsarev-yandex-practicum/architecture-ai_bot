@@ -1,0 +1,10 @@
+services:
+  bot:
+    build: .
+    image: architecture-ai-bot:local
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      LLM_URL: http://host.docker.internal:11434/api/chat
+    stdin_open: true
+    tty: true
