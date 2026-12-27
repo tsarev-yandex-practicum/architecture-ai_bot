@@ -6,6 +6,19 @@ from rag import RagBot
 EXIT = {"выход", "exit", "quit"}
 
 
+def parse_args(argv: list[str]) -> tuple[bool, list[str]]:
+    protect = True
+    queries = []
+    for arg in argv:
+        if arg == "--protect":
+            protect = True
+        elif arg == "--no-protect":
+            protect = False
+        else:
+            queries.append(arg)
+    return protect, queries
+
+
 def reply(bot: RagBot, query: str) -> str:
     try:
         return bot.answer(query)
@@ -14,9 +27,10 @@ def reply(bot: RagBot, query: str) -> str:
 
 
 def main() -> None:
-    bot = RagBot()
-    if len(sys.argv) > 1:
-        for query in sys.argv[1:]:
+    protect, queries = parse_args(sys.argv[1:])
+    bot = RagBot(protect=protect)
+    if queries:
+        for query in queries:
             print(f"Вопрос: {query}")
             print(reply(bot, query))
             print()
