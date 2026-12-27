@@ -1,0 +1,11 @@
+.git/
+.venv/
+.idea/
+.cursor/
+.env
+__pycache__/
+**/__pycache__/
+*.pyc
+data/raw/
+logs/
+scripts/compare_models.py
