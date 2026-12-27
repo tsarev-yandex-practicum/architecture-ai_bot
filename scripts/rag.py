@@ -1,11 +1,12 @@
 """RAG: поиск чанков, промпт и ответ LLM."""
+import os
 import re
 
 import requests
 
 from search_index import Searcher
 
-LLM_URL = "http://localhost:11434/api/chat"
+LLM_URL = os.environ.get("LLM_URL", "http://localhost:11434/api/chat")
 LLM_MODEL = "qwen2.5:14b"
 TOP_K = 4
 # на тестах вопросы из базы дали score от 0.531, вне базы до 0.436
@@ -120,7 +121,7 @@ def ask_llm(messages: list[dict]) -> str:
         return response.json()["message"]["content"].strip()
     except requests.ConnectionError as err:
         raise RuntimeError(
-            "Ollama не отвечает на localhost:11434. Запустите Ollama и повторите вопрос"
+            f"Ollama не отвечает на {LLM_URL}. Запустите Ollama и повторите вопрос"
         ) from err
     except requests.Timeout as err:
         raise RuntimeError("Ollama не ответила за 120 с") from err
